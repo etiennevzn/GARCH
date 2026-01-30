@@ -11,7 +11,7 @@ What is included
   - train/test split and simple out-of-sample volatility prediction example
 
 How to run
-1. Install dependencies (example):
+1. Install dependencies :
 
 ```
 pip install yfinance pandas numpy matplotlib scipy
